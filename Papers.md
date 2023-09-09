@@ -1,0 +1,2 @@
+- [Quantitative spatial comparison of diffuse optical imaging with blood oxygen level-dependent and arterial spin labeling-based functional magnetic resonance imaging](https://pubmed.ncbi.nlm.nih.gov/17212541/)
+- [A temporal comparison of BOLD, ASL, and NIRS hemodynamic responses to motor stimuli in adult humans](https://pubmed.ncbi.nlm.nih.gov/16303317/) 
